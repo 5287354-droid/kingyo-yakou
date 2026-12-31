@@ -4,12 +4,13 @@
 
 **遊ぶ → https://5287354-droid.github.io/kingyo-yakou/**
 
-- 指を置いて、金魚に寄せて、はなすとすくいます。紙の上に乗っていれば取れます
+- 指を置いて、金魚に寄せて、はなすとすくいます。紙が無事なら、乗っている物は必ず全部取れます
 - 後ろからそっと寄せると気づかれず、紙も長もちします。前からでも、追えば取れます
-- 紙は濡れるほど弱くなります
+- 紙が破れるのは、水につけすぎた時だけ。重い物をすくうほど、紙は早く傷みます
+- 夜の縁日と、昼の縁日「夏休みの昼さがり」は、はじめから遊べます
 - 一夜は約6分。遊んだ記録は、お使いの端末の中にだけ残ります
 
 ## 使っている物
-- [three.js](https://threejs.org/)(MIT License、`v5eecc12b/vendor/three.LICENSE`)
-- Yuji Boku / Kaisei Opti(SIL Open Font License、`v5eecc12b/assets/fonts/` に全文)
+- [three.js](https://threejs.org/)(MIT License、`v44fdc04d/vendor/three.LICENSE`)
+- Yuji Boku / Kaisei Opti(SIL Open Font License、`v44fdc04d/assets/fonts/` に全文)
 - 絵と音は、すべてプログラムで描き、鳴らしています
