@@ -8,9 +8,10 @@
 - 後ろからそっと寄せると気づかれず、紙も長もちします。前からでも、追えば取れます
 - 紙が破れるのは、水につけすぎた時だけ。重い物をすくうほど、紙は早く傷みます
 - 夜の縁日と、昼の縁日「夏休みの昼さがり」は、はじめから遊べます
+- ためた銭は「屋台通り」で使えます。夜に使う仕掛け、自分のポイ、金魚の育て屋、町がにぎやかになる寄進。くじはなく、買う物の中身は先に分かります
 - 一夜は約6分。遊んだ記録は、お使いの端末の中にだけ残ります
 
 ## 使っている物
-- [three.js](https://threejs.org/)(MIT License、`v44fdc04d/vendor/three.LICENSE`)
-- Yuji Boku / Kaisei Opti(SIL Open Font License、`v44fdc04d/assets/fonts/` に全文)
+- [three.js](https://threejs.org/)(MIT License、`ve69a1f7a/vendor/three.LICENSE`)
+- Yuji Boku / Kaisei Opti(SIL Open Font License、`ve69a1f7a/assets/fonts/` に全文)
 - 絵と音は、すべてプログラムで描き、鳴らしています
