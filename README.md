@@ -12,6 +12,6 @@
 - 一夜は約6分。遊んだ記録は、お使いの端末の中にだけ残ります
 
 ## 使っている物
-- [three.js](https://threejs.org/)(MIT License、`ve69a1f7a/vendor/three.LICENSE`)
-- Yuji Boku / Kaisei Opti(SIL Open Font License、`ve69a1f7a/assets/fonts/` に全文)
+- [three.js](https://threejs.org/)(MIT License、`v8bc10322/vendor/three.LICENSE`)
+- Yuji Boku / Kaisei Opti(SIL Open Font License、`v8bc10322/assets/fonts/` に全文)
 - 絵と音は、すべてプログラムで描き、鳴らしています
